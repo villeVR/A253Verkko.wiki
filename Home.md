@@ -31,3 +31,11 @@ Nykyisin käytetään rinnan kahta erilaista IP-osoitejärjestelmää **IPv6** j
 Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
 
 ![LuokanVerkko](https://github.com/user-attachments/assets/ee12d101-cec2-4b44-813d-877a5bcaa064)
+
+## IPv4-osoitteet
+IPv4 osoitteessa on 32 bittiä. Osoite koostuu kone-osasta (host) ja verkko-osasta (network). Teoriassa verkko-osassa voi olla 1-31 bittiä, mutta käytännössä raja yleensä vedetään 8 bitin välein, jolloin puhutaan **luokallisista** (class based) osoitteista. Reitittimissä ja operaattoreiden asiakasverkoissa käytetään yleensä **luokattomia** (Classless Inter Domain Routing, CIDR) osoitteita, joissa maski määritellään tarpeen mukaan.
+
+### Luokalliset IP-osoitteet
+| Luokka | Bittimaski | Desimaalimaski | Osoitealue |
+|---|---|---|---|
+A | /8 | 225.0.0.0 | 0.0.0.0 - 127.255.255.255
