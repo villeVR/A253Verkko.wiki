@@ -37,8 +37,10 @@ Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
 IPv4 osoitteessa on 32 bittiä. Osoite koostuu kone-osasta (host) ja verkko-osasta (network). Teoriassa verkko-osassa voi olla 1-31 bittiä, mutta käytännössä raja yleensä vedetään 8 bitin välein, jolloin puhutaan **luokallisista** (class based) osoitteista. Reitittimissä ja operaattoreiden asiakasverkoissa käytetään yleensä **luokattomia** (Classless Inter Domain Routing, CIDR) osoitteita, joissa maski määritellään tarpeen mukaan.
 
 ### Luokalliset IP-osoitteet
-| Luokka | Bittimaski | Desimaalimaski | Osoitealue |
-|---|---|---|---|
-A | /8 | 225.0.0.0 | 0.0.0.0 - 127.255.255.255
-B | /16 | 255.255.0.0 | 128.0.0.0 - 191.255.255.255
-C | /24 | 255.255.255.0 | 192.0.0.0 - 223.255.255.255
+| Luokka | Bittimaski | Desimaalimaski | Osoitealue | Osotteita / verkko |
+|---|---|---|---|---|
+A | /8 | 225.0.0.0 | 0.0.0.0 - 127.255.255.255 | 16 milj.
+B | /16 | 255.255.0.0 | 128.0.0.0 - 191.255.255.255 | 65 536
+C | /24 | 255.255.255.0 | 192.0.0.0 - 223.255.255.255 | 256
+
+Näiden lisäksi on myös D- ka E-luokka. Ne eivät kuitenkaan ota kantaa verkkobittien määrään. D-luokka on ryhmäosotteita varten (multicast group). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239. E-luokka, johon (Experimental) on terkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokollia. 
