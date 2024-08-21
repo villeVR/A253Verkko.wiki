@@ -84,3 +84,5 @@ Sallitut oktetit ovat
 * 240
 * 248
 * 252
+
+Lisäksi muissa kuin viimeisessä oktetissa voi käyttää 254 ja 255 arvoja.
