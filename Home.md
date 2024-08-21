@@ -28,3 +28,4 @@ Nykyisin käytetään rinnan kahta erilaista IP-osoitejärjestelmää **IPv6** j
                                        10.66.0.3
    NetBIOS over Tcpip. . . . . . . . : Enabled
 ```
+![LuokanVerkko](https://github.com/user-attachments/assets/ee12d101-cec2-4b44-813d-877a5bcaa064)
