@@ -28,6 +28,7 @@ Nykyisin käytetään rinnan kahta erilaista IP-osoitejärjestelmää **IPv6** j
                                        10.66.0.3
    NetBIOS over Tcpip. . . . . . . . : Enabled
 ```
+
 Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
 
 ![LuokanVerkko](https://github.com/user-attachments/assets/ee12d101-cec2-4b44-813d-877a5bcaa064)
@@ -39,3 +40,4 @@ IPv4 osoitteessa on 32 bittiä. Osoite koostuu kone-osasta (host) ja verkko-osas
 | Luokka | Bittimaski | Desimaalimaski | Osoitealue |
 |---|---|---|---|
 A | /8 | 225.0.0.0 | 0.0.0.0 - 127.255.255.255
+B | /16 | 255.255.0.0 | 128.0.0.0 - 191.255.255.255
