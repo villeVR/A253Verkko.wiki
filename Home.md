@@ -43,4 +43,7 @@ A | /8 | 225.0.0.0 | 0.0.0.0 - 127.255.255.255 | 16 milj.
 B | /16 | 255.255.0.0 | 128.0.0.0 - 191.255.255.255 | 65 536
 C | /24 | 255.255.255.0 | 192.0.0.0 - 223.255.255.255 | 256
 
-Näiden lisäksi on myös D- ka E-luokka. Ne eivät kuitenkaan ota kantaa verkkobittien määrään. D-luokka on ryhmäosotteita varten (multicast group). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239. E-luokka, johon (Experimental) on terkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokollia. 
+Näiden lisäksi on myös D- ka E-luokka. Ne eivät kuitenkaan ota kantaa verkkobittien määrään. D-luokka on ryhmäosotteita varten (multicast group). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239. E-luokka (Experimental), johon loput osoitteet kuuluvat, on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokollia.
+
+### Luokattomat osoitteet
+Luokallisia osoitteita käytettäessä konemäärät ovat joko liian suuria tai liian pieniä. Suuret osoitesarjat (A- ja B-luokat) voidaan jakaa pienempiin osiin, jolloin puhutaan aliverkottamisesta (subnetting) tai pieniä osoitesarjoja voi yhdistää suuremmaksi verkoksi yliverkottamalla (supernetting). 
