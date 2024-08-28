@@ -88,4 +88,4 @@ Sallitut oktetit ovat
 Lisäksi muissa kuin viimeisessä oktetissa voi käyttää 254 ja 255 arvoja.
 
 ### Laitemäärän mitoitus
-Konebittien määrä ratkaisee kuinka monta laitetta verkkoon mahtuu. Jos verkkobittejä on 8 (A-luokka) koneosoitteelle jää 24 bittiä. Osoitteita on silloin 2<sup>24</sup> kpl. 
+Konebittien määrä ratkaisee kuinka monta laitetta verkkoon mahtuu. Jos verkkobittejä on 8 (A-luokka) koneosoitteelle jää 24 bittiä. Osoitteita on silloin 2<sup>24</sup> kpl. Tässä tapauksessa n. 16 miljoonaa. Koneita verkossa voi kuitenkin olla vain 2<sup>24</sup> - 2 kpl, koska itse verkolle varataan osoite. Toinen osoite tarvitaan, kun halutaan lähettää sama viesti verkon kaikille  koneille. 
