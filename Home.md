@@ -103,3 +103,10 @@ Esimerkkejä seuraavassa taulukossa:
 172.18.64.1/16 | 172.18.0.0 | 172.18.255.255
 192.168.253.100/24 | 192.168.253.0 | 192.168.253.255
 83.38.132.1/30 | 83.38.132.0 | 83.38.132.3
+
+Taulukon kolmessa ensimmäisessä esimerkissä verkko- ja koneosan raja menee okteteittain. Viimeisessä on tehty maksimaalinen aliverkotus. Koneosaan jää ainoastaan 2 bittiä.
+
+* `00` verkko-osoite, 0 desimaalilukuna
+* `01` koneosoite, 1 desimaalilukuna
+* `10` koneosoite, 2 desimaalilukuna
+* `11` suunnattu levitysosoite, 3 desimaalilukua
