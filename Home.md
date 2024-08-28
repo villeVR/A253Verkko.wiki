@@ -116,4 +116,4 @@ Yliverkotuksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja toisi
 
 192.168.0.0/24 ja 192.168.1./24 voidaan yhdistää toisiinsa pienentämällä maski 23 bittiin. Tällöin syntyy uusi verkko 192.168.0.0/23, jonka verkko-osoite on 192.168.0.0 ja levitysosoite 192.168.1.255. Tällöin saadaan aikaiseksi n. 500 koneen verkko. Jos bittimäärää maskissa pienennetään 22:en saadaan yhdistettyä 4 peräkkäistä verkkoa yhdeksi 1000 koneen verkoksi. 192.168.0.0, 192.168.1.0, 192.168.2.0 ja 192.168.3.0 osoitesarjat voidaan yhdistää keskenään, jolloin saadaan verkko 192.168.0.0/22, jonka verkko-osoite on 192.168.0.0 ja levitysosoite on 192.168.3.255.
 
-> :warning: Yhdistäminen pitää aina aloittaa alusta eli esim. verkosta 192.168.0.0 Esim. verkkojen 192.168.1.0 ja 192.168.2.0 yhdistäminen ei ole mahdollista.
+> :warning: Yhdistäminen pitää aina aloittaa alusta eli esim. verkosta 192.168.0.0 Esim. verkkojen 192.168.1.0 ja 192.168.2.0 yhdistäminen ei ole mahdollista. Suuremman osoitesarjan jakaminen pienempiin verkkoihin on paljon helpompaa. Yliverkotuksessa kannattaa käyttää verkkolaskinta, koska se estää väärien verkkojen yhdistämiset.
