@@ -88,4 +88,10 @@ Sallitut oktetit ovat
 Lisäksi muissa kuin viimeisessä oktetissa voi käyttää 254 ja 255 arvoja.
 
 ### Laitemäärän mitoitus
-Konebittien määrä ratkaisee kuinka monta laitetta verkkoon mahtuu. Jos verkkobittejä on 8 (A-luokka) koneosoitteelle jää 24 bittiä. Osoitteita on silloin 2<sup>24</sup> kpl. Tässä tapauksessa n. 16 miljoonaa. Koneita verkossa voi kuitenkin olla vain 2<sup>24</sup> - 2 kpl, koska itse verkolle varataan osoite. Toinen osoite tarvitaan, kun halutaan lähettää sama viesti verkon kaikille  koneille. 
+Konebittien määrä ratkaisee kuinka monta laitetta verkkoon mahtuu. Jos verkkobittejä on 8 (A-luokka) koneosoitteelle jää 24 bittiä. Osoitteita on silloin 2<sup>24</sup> kpl. Tässä tapauksessa n. 16 miljoonaa. Koneita verkossa voi kuitenkin olla vain 2<sup>24</sup> - 2 kpl, koska itse verkolle varataan osoite. Toinen osoite tarvitaan, kun halutaan lähettää sama viesti verkon kaikille koneille.
+
+#### Verkon osoite
+Verkon osoitteessa kaikki koneosan bitit ovat 0-bittejä. Esim. luokan verkon verkko-osoite on `192.168.253.0/24` Viimeinen oktetti on binäärilukuna `00000000` ja desimaalilukuna 0.
+
+#### Levitysosoite
+Kaikille koneilla osoitetut viestit lähetetään IP-osoitteeseen, jonka koneosan kaikki bitit ovat 1-bittejä. Luokan verkossa se on `192.168.196.253.255/24`, jossa viimeinen oktetti on binäärimuodossa `11111111` ja desimaalimuodossa 255.
